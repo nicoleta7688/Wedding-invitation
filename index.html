@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f3ec" />
+    <title>Vitalie & Nicoleta — 22 mai 2027</title>
+    <meta
+      name="description"
+      content="Invitație la nunta lui Vitalie și Nicoleta — sâmbătă, 22 mai 2027, Rich Land, Sala Rubin."
+    />
+    <meta property="og:title" content="Vitalie & Nicoleta — 22 mai 2027" />
+    <meta property="og:description" content="Cu bucurie vă invităm la nunta noastră." />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80"
+    />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Montserrat:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Ornamente SVG reutilizabile -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <path id="leaf" d="M0 0C4-5 11-5.5 15 0C11 5.5 4 5 0 0Z" />
+        <g id="branch" fill="none" stroke="currentColor" stroke-width=".8" stroke-linecap="round">
+          <path d="M88 15Q55 12.5 18 15" />
+          <use href="#leaf" transform="translate(80 14.6) rotate(-150)" />
+          <use href="#leaf" transform="translate(70 14.2) rotate(150)" />
+          <use href="#leaf" transform="translate(58 13.9) rotate(-152)" />
+          <use href="#leaf" transform="translate(47 13.9) rotate(152)" />
+          <use href="#leaf" transform="translate(36 14.1) rotate(-155)" />
+          <use href="#leaf" transform="translate(27 14.4) rotate(155)" />
+          <use href="#leaf" transform="translate(19 15) rotate(180)" />
+        </g>
+        <symbol id="divider" viewBox="0 0 200 30">
+          <use href="#branch" />
+          <use href="#branch" transform="matrix(-1 0 0 1 200 0)" />
+          <path
+            d="M100 10.5l4.5 4.5-4.5 4.5-4.5-4.5z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width=".8"
+          />
+          <circle cx="100" cy="15" r="1.2" fill="currentColor" />
+        </symbol>
+        <symbol id="mono" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-width=".8" />
+          <circle
+            cx="50"
+            cy="50"
+            r="44"
+            fill="none"
+            stroke="currentColor"
+            stroke-width=".5"
+            opacity=".6"
+          />
+          <path d="M30 74L70 26" stroke="currentColor" stroke-width=".6" />
+          <text
+            x="35"
+            y="52"
+            text-anchor="middle"
+            font-family="Cormorant Garamond, Georgia, serif"
+            font-size="30"
+            font-weight="300"
+            fill="currentColor"
+          >
+            V
+          </text>
+          <text
+            x="66"
+            y="77"
+            text-anchor="middle"
+            font-family="Cormorant Garamond, Georgia, serif"
+            font-size="30"
+            font-weight="300"
+            fill="currentColor"
+          >
+            N
+          </text>
+        </symbol>
+      </defs>
+    </svg>
+
+    <!-- ===================== PLICUL ===================== -->
+    <div class="envelope-screen" id="envelopeScreen" aria-hidden="false">
+      <p class="env-to">O invitație pentru tine</p>
+      <p class="env-names">Vitalie &amp; Nicoleta</p>
+      <button class="envelope" id="envelope" type="button" aria-label="Deschide invitația">
+        <span class="env-back"></span>
+        <span class="env-letter"><b>V &amp; N</b><i>22 · 05 · 2027</i></span>
+        <span class="env-pocket"
+          ><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="gPocket" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f1e8db" />
+                <stop offset="1" stop-color="#eadfcf" />
+              </linearGradient>
+            </defs>
+            <path d="M0 0L50 54L100 0V100H0Z" fill="url(#gPocket)" />
+            <path
+              d="M0 0L50 100M100 0L50 100"
+              fill="none"
+              stroke="rgba(150,120,90,.25)"
+              stroke-width="1"
+              vector-effect="non-scaling-stroke"
+            /></svg
+        ></span>
+        <span class="env-flap"
+          ><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="gFlap" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ebe1d2" />
+                <stop offset="1" stop-color="#e2d5c2" />
+              </linearGradient>
+            </defs>
+            <path d="M0 0H100L50 100Z" fill="url(#gFlap)" /></svg
+        ></span>
+        <span class="seal">V&amp;N</span>
+      </button>
+      <p class="env-hint">Atinge sigiliul pentru a deschide</p>
+    </div>
+
+    <!-- ===================== NAVIGARE ===================== -->
+    <nav class="nav" id="nav" aria-label="Navigare principală">
+      <a href="#acasa" class="nav-mono" aria-label="Sus">V<span>&amp;</span>N</a>
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navLinks"
+        aria-label="Meniu"
+      >
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#intro">Invitația</a>
+        <a href="#poveste">Povestea</a>
+        <a href="#detalii">Detalii</a>
+        <a href="#locatie">Locație</a>
+        <a href="#invitati">Invitați</a>
+        <a href="#rsvp">RSVP</a>
+      </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <header class="hero" id="acasa">
+      <div class="hero-bg" role="img" aria-label="Fotografie de nuntă"></div>
+      <div class="hero-inner">
+        <svg class="monogram" aria-hidden="true"><use href="#mono" /></svg>
+        <p class="eyebrow">Cu bucurie vă invităm la nunta noastră</p>
+        <h1>Vitalie <span class="amp">&amp;</span> Nicoleta</h1>
+        <p class="hero-sub">Un nou capitol începe...</p>
+        <div class="hero-date">
+          <span>Sâmbătă</span>
+          <span><strong>22 · 05 · 2027</strong></span>
+          <span>Richland</span>
+        </div>
+      </div>
+      <a href="#intro" class="scroll-cue" aria-label="Derulează în jos">Descoperă<i></i></a>
+    </header>
+
+    <main>
+      <!-- ===================== INVITAȚIA ===================== -->
+      <section class="invite" id="intro">
+        <div class="wrap">
+          <article class="card" data-reveal>
+            <svg class="ornament" viewBox="0 0 200 30" aria-hidden="true">
+              <use href="#divider" />
+            </svg>
+            <p class="kicker">O zi specială · Oameni dragi</p>
+            <h2>Dragii noștri,</h2>
+            <p class="lead">
+              Cu inimile pline de bucurie, vă invităm să ne fiți alături în ziua în care vom spune
+              <em>DA</em> și vom începe împreună un nou capitol al poveștii noastre.
+            </p>
+            <p class="godparents-label">Alături de nașii noștri</p>
+            <p class="godparents">Vasile <span>&amp;</span> Andreea</p>
+            <p class="lead">
+              ne dorim să sărbătorim acest moment special în compania celor dragi nouă.
+            </p>
+            <p class="lead closing">Prezența voastră va face această zi și mai frumoasă!</p>
+          </article>
+
+          <div class="countdown-block" data-reveal>
+            <p class="kicker">Până la marea zi</p>
+            <div class="countdown" aria-label="Numărătoare inversă până la nuntă">
+              <div><strong id="days">—</strong><span>Zile</span></div>
+              <div><strong id="hours">—</strong><span>Ore</span></div>
+              <div><strong id="minutes">—</strong><span>Minute</span></div>
+              <div><strong id="seconds">—</strong><span>Secunde</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== POVESTEA ===================== -->
+      <section class="story" id="poveste">
+        <div class="wrap">
+          <div data-reveal>
+            <p class="kicker">The beginning of forever</p>
+            <h2>Our story</h2>
+            <p class="lead">Unele momente nu au nevoie de cuvinte.</p>
+          </div>
+          <!-- Pentru a adăuga fotografiile: puneți <img src="poza.jpg" alt=""> în interiorul fiecărui .photo-slot -->
+          <div class="gallery">
+            <figure class="frame" data-reveal data-delay="1">
+              <div class="ph">
+                <div class="photo-slot">
+                  <img src="img/stanga.jpg" />
+                  <!-- <small>Fotografia voastră<br />din momentul cererii în căsătorie</small> -->
+                </div>
+              </div>
+              <!-- <figcaption>Cererea</figcaption> -->
+            </figure>
+            <figure class="frame arch" data-reveal>
+              <div class="ph">
+                <div class="photo-slot">
+                  <img src="img/cererea.jpg" />
+                  <!-- <small>Un moment special<br />împreună</small> -->
+                </div>
+              </div>
+              <!-- <figcaption>Noi doi</figcaption> -->
+            </figure>
+            <figure class="frame" data-reveal data-delay="2">
+              <div class="ph">
+                <div class="photo-slot">
+                  <img src="img/dreapta.jpg" />
+                  <!-- <small>Încă o amintire<br />preferată</small> -->
+                </div>
+              </div>
+              <!-- <figcaption>Amintiri</figcaption> -->
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== DETALII ===================== -->
+      <section id="detalii">
+        <div class="wrap">
+          <div data-reveal>
+            <p class="kicker">Save the date</p>
+            <h2>Wedding day</h2>
+          </div>
+          <div class="details">
+            <div class="detail" data-reveal>
+              <div class="icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                  stroke-linecap="round"
+                >
+                  <rect x="3.5" y="5" width="17" height="15.5" rx="1" />
+                  <path d="M3.5 10h17M8 3v4M16 3v4" />
+                </svg>
+              </div>
+              <div class="label">Data</div>
+              <p>22 mai 2027<em>Sâmbătă</em></p>
+            </div>
+            <div class="detail" data-reveal data-delay="1">
+              <div class="icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                  stroke-linecap="round"
+                >
+                  <circle cx="12" cy="12" r="8.5" />
+                  <path d="M12 7v5l3.2 2" />
+                </svg>
+              </div>
+              <div class="label">Ora</div>
+              <p>17:00<em>Întâmpinarea oaspeților</em></p>
+            </div>
+            <div class="detail" data-reveal data-delay="2">
+              <div class="icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                  stroke-linecap="round"
+                >
+                  <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z" />
+                  <circle cx="12" cy="10" r="2.3" />
+                </svg>
+              </div>
+              <div class="label">Locația</div>
+              <p>Richland<em>Sala Rubin</em></p>
+            </div>
+          </div>
+          <div class="center details-cta" data-reveal>
+            <a
+              class="btn"
+              target="_blank"
+              rel="noopener"
+              href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nunta%20Vitalie%20%26%20Nicoleta&amp;dates=20270522T150000Z/20270523T000000Z&amp;location=Richland%20%E2%80%93%20Sala%20Rubin%2C%20Gratiesti%2C%20Moldova&amp;details=Cu%20bucurie%20v%C4%83%20a%C8%99tept%C4%83m%20la%20nunta%20noastr%C4%83!"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.3"
+                stroke-linecap="round"
+              >
+                <rect x="3.5" y="5" width="17" height="15.5" rx="1" />
+                <path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5" />
+              </svg>
+              Adaugă în calendar
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== LOCAȚIE ===================== -->
+      <section class="location" id="locatie">
+        <div class="wrap">
+          <div data-reveal>
+            <p class="kicker">Ne întâlnim aici</p>
+            <h2>Location</h2>
+          </div>
+          <div class="loc-grid" data-reveal>
+            <div class="loc-info">
+              <svg class="ornament sm" viewBox="0 0 200 30" aria-hidden="true">
+                <use href="#divider" />
+              </svg>
+              <p class="venue">Richland</p>
+              <p class="hall">Sala Rubin</p>
+              <address>Grătiești<br />Chișinău, Moldova</address>
+              <div>
+                <a
+                  class="btn solid"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://www.google.com/maps/dir/?api=1&amp;destination=Richland%2C%20Gratiesti%2C%20Moldova"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M3 11l18-8-8 18-2-8z" />
+                  </svg>
+                  Vezi traseul
+                </a>
+              </div>
+            </div>
+            <div class="map-wrap">
+              <iframe
+                class="map"
+                loading="lazy"
+                src="https://www.google.com/maps?q=Richland%2C%20Gratiesti%2C%20Moldova&amp;output=embed"
+                title="Hartă Richland – Sala Rubin"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== INVITAȚI SPECIALI ===================== -->
+      <section class="special" id="invitati">
+        <div class="wrap">
+          <div data-reveal>
+            <p class="kicker">The celebration</p>
+            <h2>Invitați speciali</h2>
+            <p class="lead">O seară plină de energie, muzică și momente de neuitat.</p>
+            <svg class="ornament sm" viewBox="0 0 200 30" aria-hidden="true">
+              <use href="#divider" />
+            </svg>
+          </div>
+          <div class="performers" data-reveal>
+            <div class="performer"><span>Moderator</span><strong>Lucian Dumitrescu</strong></div>
+            <div class="performer"><span>DJ</span><strong>DJ Black</strong></div>
+            <div class="performer"><span>Show</span><strong>Surpriză</strong></div>
+            <div class="performer"><span>Saxofon</span><strong>Steep Sax</strong></div>
+            <div class="performer"><span>Voce</span><strong>Ștefan Burlacu</strong></div>
+            <div class="performer"><span>Dans</span><strong>Go Art Dance</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== RSVP ===================== -->
+      <section class="rsvp" id="rsvp">
+        <div class="wrap">
+          <div data-reveal>
+            <p class="kicker">RSVP</p>
+            <h2>Te rugăm să ne confirmi</h2>
+            <p class="lead">Ne-ar bucura să știm dacă vei fi alături de noi.</p>
+          </div>
+          <form class="rsvp-card" id="rsvpForm" data-reveal novalidate>
+            <label class="field">
+              <span>Numele și prenumele</span>
+              <input
+                id="guestName"
+                type="text"
+                placeholder="ex. Ana Popescu"
+                autocomplete="name"
+                required
+              />
+            </label>
+            <fieldset class="choice">
+              <legend>Vei fi alături de noi?</legend>
+              <div class="choice-row">
+                <label
+                  ><input type="radio" name="attendance" value="Da, voi participa" required /><span
+                    >Da, cu drag!</span
+                  ></label
+                >
+                <label
+                  ><input
+                    type="radio"
+                    name="attendance"
+                    value="Din păcate, nu pot participa"
+                  /><span>Din păcate, nu pot</span></label
+                >
+              </div>
+            </fieldset>
+            <label class="field" id="guestsField">
+              <span>Număr de persoane</span>
+              <select id="guests">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Un gând pentru miri (opțional)</span>
+              <textarea id="message" rows="3" placeholder="Câteva cuvinte..."></textarea>
+            </label>
+            <button class="btn solid" type="submit">Trimite confirmarea</button>
+            <p class="form-note" id="formMessage" aria-live="polite">
+              Confirmarea va fi pregătită într-un e-mail către miri.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <!-- ===================== RUGĂMINȚI ===================== -->
+      <section class="notes">
+        <div class="wrap">
+          <div data-reveal>
+            <p class="kicker">Câteva mici rugăminți</p>
+            <h2>Pentru o zi perfectă</h2>
+          </div>
+          <div class="notes-grid">
+            <div class="note-card" data-reveal>
+              <div class="icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M10 5.2a2 2 0 1 1 2 2v1.6l8.6 6.8a.8.8 0 0 1-.5 1.4H3.9a.8.8 0 0 1-.5-1.4L12 8.8"
+                  />
+                </svg>
+              </div>
+              <h3>Dress code</h3>
+              <p>
+                Vă rugăm să evitați <strong>ținutele albe</strong>, pentru ca albul să rămână al
+                miresei.
+              </p>
+            </div>
+            <div class="note-card" data-reveal data-delay="1">
+              <div class="icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 21v-9" />
+                  <path
+                    d="M12 12c-3.2 0-5-2.3-5-6.2 2.1 0 3.6 1 5 2.6 1.4-1.6 2.9-2.6 5-2.6 0 3.9-1.8 6.2-5 6.2z"
+                  />
+                  <path d="M12 8.4V4" />
+                  <path
+                    d="M12 17.5c-1.8-1.9-3.6-2.3-5.2-2.2.8 2 2.8 3 5.2 2.2zM12 16c1.8-1.9 3.6-2.3 5.2-2.2-.8 2-2.8 3-5.2 2.2z"
+                  />
+                </svg>
+              </div>
+              <h3>Un gând în loc de flori</h3>
+              <p>
+                Prezența voastră este cel mai frumos cadou. Vă rugăm să nu aduceți flori —
+                bucurați-vă de zi alături de noi!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <svg class="monogram" aria-hidden="true"><use href="#mono" /></svg>
+      <p class="kicker">Cu dragoste,</p>
+      <p class="signature">Vitalie &amp; Nicoleta</p>
+      <p class="date">22 · 05 · 2027</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
