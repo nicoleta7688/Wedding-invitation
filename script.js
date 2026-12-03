@@ -11,15 +11,15 @@
   }
 
   // dacă invitația a fost deja deschisă în această sesiune, nu mai arătăm plicul
-  let seen = false;
-  try {
-    seen = sessionStorage.getItem('invite-opened') === '1';
-  } catch (e) {}
-  if (seen || location.hash) {
-    screen.remove();
-    startHero();
-    return;
-  }
+  // let seen = false;
+  // try {
+  //   seen = sessionStorage.getItem('invite-opened') === '1';
+  // } catch (e) {}
+  // if (seen || location.hash) {
+  //   screen.remove();
+  //   startHero();
+  //   return;
+  // }
 
   document.documentElement.classList.add('locked');
 
@@ -33,12 +33,25 @@
     screen.classList.add('opening');
     env.classList.add('open');
     setTimeout(() => env.classList.add('rise'), 1900 * t);
+    // După animația plicului, apare fotografia nașei
     setTimeout(() => {
-      screen.classList.add('gone');
+      screen.remove();
       document.documentElement.classList.remove('locked');
+
+      const prank = document.getElementById('prankScreen');
+      prank.classList.add('show');
+
       startHero();
+
+      // După 4 secunde dispare fotografia
+      setTimeout(() => {
+        prank.style.opacity = '0';
+
+        setTimeout(() => {
+          prank.remove();
+        }, 700);
+      }, 4000);
     }, 2500 * t);
-    setTimeout(() => screen.remove(), 3600 * t + 50);
   }
   env.addEventListener('click', open);
 })();
