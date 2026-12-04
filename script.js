@@ -102,47 +102,6 @@ tick();
 setInterval(tick, 1000);
 
 /* ---------- RSVP ---------- */
-// const RSVP_EMAIL = 'nicutabors@gmail.com';
-// const form = document.getElementById('rsvpForm');
-// const msg = document.getElementById('formMessage');
-// const guestsField = document.getElementById('guestsField');
-
-// form.querySelectorAll('input[name=attendance]').forEach((r) =>
-//   r.addEventListener('change', () => {
-//     guestsField.classList.toggle('is-disabled', r.checked && r.value.startsWith('Din'));
-//   }),
-// );
-
-// form.addEventListener('submit', function (e) {
-//   e.preventDefault();
-//   const name = document.getElementById('guestName').value.trim();
-//   const choice = form.querySelector('input[name=attendance]:checked');
-//   if (!name) {
-//     msg.textContent = 'Te rugăm să ne spui numele tău.';
-//     document.getElementById('guestName').focus();
-//     return;
-//   }
-//   if (!choice) {
-//     msg.textContent = 'Te rugăm să alegi dacă vei fi alături de noi.';
-//     return;
-//   }
-//   const attending = !choice.value.startsWith('Din');
-//   const guests = document.getElementById('guests').value;
-//   const note = document.getElementById('message').value.trim();
-
-//   const subject = encodeURIComponent('Confirmare RSVP — Nunta Vitalie & Nicoleta');
-//   let text = 'Nume: ' + name + '\nConfirmare: ' + choice.value;
-//   if (attending) text += '\nNumăr de persoane: ' + guests;
-//   if (note) text += '\nMesaj: ' + note;
-//   const body = encodeURIComponent(text);
-
-//   window.location.href = 'mailto:' + RSVP_EMAIL + '?subject=' + subject + '&body=' + body;
-//   msg.textContent = attending
-//     ? 'Mulțumim! Abia așteptăm să sărbătorim împreună.'
-//     : 'Mulțumim că ne-ai anunțat. Ne vei lipsi!';
-// });
-
-/* ---------- RSVP ---------- */
 
 const GOOGLE_SCRIPT_URL =
   'https://script.google.com/macros/s/AKfycbzQRkmUdO9oEyEqZhRcaZkL1SoFhcbT95nVq4D_fXroNueYVLlA7HyHBYbriVjfHTZecQ/exec';
