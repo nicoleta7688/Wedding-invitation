@@ -1310,6 +1310,14 @@ textarea:focus {
   .nav.menu-open {
     color: var(--ink);
   }
+
+  /* Repară meniul mobil când pagina este derulată */
+  .nav.scrolled.menu-open {
+    background: var(--paper);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
   .nav.menu-open .nav-toggle span:first-child {
     transform: translateY(4px) rotate(45deg);
   }
