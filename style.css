@@ -658,9 +658,6 @@ section {
 /* ============================================================
    INVITAȚIA (CARD)
    ============================================================ */
-.invite {
-  padding-top: clamp(90px, 12vw, 150px);
-}
 .card {
   position: relative;
   max-width: 760px;
@@ -717,7 +714,7 @@ section {
 }
 
 .countdown-block {
-  margin: clamp(70px, 9vw, 110px) auto 0;
+  margin: clamp(44px, 9vw, 110px) auto 0;
   text-align: center;
 }
 .countdown {
@@ -1363,7 +1360,7 @@ textarea:focus {
     font-size: 18px;
   }
   section {
-    padding: 84px 18px;
+    padding: 44px 18px;
   }
   .hero {
     padding: 110px 22px 120px;
